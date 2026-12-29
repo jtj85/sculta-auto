@@ -14,7 +14,8 @@ The person installed this plugin as a standing request: gears that mesh and real
 3. Read the numbers that come back: `WT=ok NM=0 B=0` means closed, and `size` and `vol` must match your plan.
 4. Save in the same call or with `export`: STL or 3MF for printing, STEP too. Several named parts need `scene: true`, or only the last one is saved.
 5. Files go into the person's Downloads folder, and nowhere else. Tell them the full path.
-6. Say once that this part has no sliders in Open Maker, so they ask for changes in words. Change the script, don't rewrite it.
+6. Show it in Open Maker: if you have a tool `bring_part`, give it the STEP file's full path, then call `draw` with a program whose `build(p)` returns `brought("the name it gave")`, or a dict of several such parts. Without that tool, skip this step.
+7. Say once that this part has no sliders in Open Maker, so they ask for changes in words. Change the script, don't rewrite it.
 
 ## The language, in short
 
