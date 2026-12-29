@@ -20,7 +20,8 @@ The person installed this plugin as a standing request: gears that mesh and real
 
 - Start with `units("mm")`. Without it Sculta counts in metres. Z is up.
 - A part is `name = shape | step | step`. `#` starts a comment. Helpers start with `_`.
-- Shapes: `box(x, y, z)`, `cyl(r, h)`, `sphere(r)`, `gear(teeth, module=m, h=h, bore=d)`, `thread(r_minor, r_major, pitch, length)`. They sit centred on the origin unless you give `at=(x,y,z)` or `z0=0`.
+- Shapes: `box(x, y, z)`, `cyl(r, h)`, `sphere(r)`, `gear(teeth, module=m, h=h, bore=r)`, `thread(r_minor, r_major, pitch, length)`. They sit centred on the origin unless you give `at=(x,y,z)` or `z0=0`.
+- Every `r` is a radius, `bore` too: a hole for a 5 mm shaft is `bore=2.65`.
 - Steps: `cut(shape, at=[...])`, `add(shape)`, `move(x,y,z)`, `rot(x,y,z)` in degrees, `bevel(...)`, `shell(t, open_top=true)`.
 - A cutter is taller than what it cuts. Parts that join overlap by 0.02.
 - Two gears mesh when their centres are `module * (teeth1 + teeth2) / 2` apart, and the second is turned by half a tooth: `rot(0, 0, 180 / teeth2)`.
@@ -32,11 +33,11 @@ z1 = 12
 z2 = 24
 h = 8.0
 cd = m * (z1 + z2) / 2
-pinion = gear(z1, module=m, h=h, bore=5.3, z0=0)
-wheel = gear(z2, module=m, h=h, bore=5.3, z0=0) | rot(0, 0, 180 / z2) | move(cd, 0, 0)
+pinion = gear(z1, module=m, h=h, bore=2.65, z0=0)
+wheel = gear(z2, module=m, h=h, bore=2.65, z0=0) | rot(0, 0, 180 / z2) | move(cd, 0, 0)
 ```
 
-For printing, give a shaft hole 0.3 mm more than the shaft, and tell the person the distance between the centres.
+For printing, make a shaft hole 0.3 mm wider than the shaft, and move the centres about 0.3 mm further apart so that the teeth have air. Tell the person that distance.
 
 ## Few tokens
 
