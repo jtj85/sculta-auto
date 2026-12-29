@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="sculta-auto">
+  <rect width="96" height="96" rx="20" fill="#4a3320"/>
+  <g fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="40" cy="52" r="17"/>
+    <circle cx="40" cy="52" r="5"/>
+    <path d="M40 27v8M40 69v8M15 52h8M57 52h8M22.300 34.300l5.700 5.700M52 64l5.700 5.700M22.300 69.700 28 64M52 40l5.700-5.700"/>
+  </g>
+  <circle cx="71" cy="27" r="10" fill="#f2a33a"/>
+  <circle cx="71" cy="27" r="3.500" fill="#4a3320"/>
+</svg>

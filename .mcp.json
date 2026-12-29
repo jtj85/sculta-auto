@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sculta": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/sculta-auto.mjs"]
+    }
+  }
+}
